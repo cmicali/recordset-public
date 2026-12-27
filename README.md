@@ -2,7 +2,7 @@
 
 **[Download the Mac beta](https://recordset.app/#beta)** · [Take the tour](https://recordset.app/) · [What to test](https://recordset.app/#testing) · [Report an issue](https://github.com/cmicali/recordset-public/issues/new?template=report.yml)
 
-**Recordset** is a music player for Mac, iPhone, and iPad. Point it at your music folders and start listening. Your files stay where they are.
+**Recordset** is a music player for Mac, iPhone, and iPad.
 
 - **Listen on Mac.** Play albums without gaps and send bit-perfect audio to your DAC.
 - **Take your music with you.** Sync playlists and ratings through iCloud. Download albums from your Mac to listen offline on iPhone or iPad.
