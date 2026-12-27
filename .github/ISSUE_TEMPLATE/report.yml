@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **This report will be public.** Leave out personal details, file paths, and diagnostic reports. Check screenshots for anything you’d like to keep private.
+        **This report will be public.** Check screenshots and diagnostics for personal details and file paths. You can edit or remove anything Recordset filled in before posting.
   - type: textarea
     id: description
     attributes:
@@ -29,3 +29,15 @@ body:
       label: Recordset version and build
       description: On Mac, choose **Recordset → About Recordset**. On iPhone or iPad, open **Settings → About** in Recordset.
       placeholder: 0.1 (1234)
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic summary
+      description: On Mac, Help → Report Issue… fills this in with the app’s state when you opened the form.
+      render: text
+  - type: textarea
+    id: report
+    attributes:
+      label: Additional diagnostics
+      description: On Mac, choose **Help → Copy Diagnostics…**. Review the report, then paste the parts that help explain the problem. Remove anything you want to keep private.
+      render: text
