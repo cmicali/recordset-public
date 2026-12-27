@@ -1,0 +1,31 @@
+name: Report an issue
+description: Report a bug or suggest a change to Recordset.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Leave out personal details, file paths, and diagnostic reports. Check screenshots for anything you’d like to keep private.
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like to report?
+      description: Tell me what happened and what you expected. If you’re suggesting a change, how would it help you?
+      placeholder: I paused a song and switched to another playlist. When I pressed Play, the song started over. I expected it to pick up where I paused it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce the problem?
+      description: If you can repeat it, list the steps and say how often it happens.
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: MacBook Air with macOS 26.1
+  - type: input
+    id: version
+    attributes:
+      label: Recordset version and build
+      description: On Mac, choose **Recordset → About Recordset**. On iPhone or iPad, open **Settings → About** in Recordset.
+      placeholder: 0.1 (1234)
